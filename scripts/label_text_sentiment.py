@@ -13,8 +13,8 @@ os.environ.setdefault("HF_HOME", str(PROJECT_ROOT / ".cache" / "huggingface"))
 
 from transformers import pipeline
 
-INPUT_FILE = PROJECT_ROOT / "DATA" / "reviews_november_2026_labeled.csv"
-OUTPUT_FILE = PROJECT_ROOT / "DATA" / "reviews_november_2026_processed.csv"
+INPUT_FILE = PROJECT_ROOT / "DATA" / "processed" / "reviews_november_2026_labeled.csv"
+OUTPUT_FILE = PROJECT_ROOT / "DATA" / "processed" / "reviews_november_2026_processed.csv"
 MODEL_NAME = "airzipm/sentiment-analysis-muril-v2"
 BATCH_SIZE = 16
 CHECKPOINT_EVERY = 256

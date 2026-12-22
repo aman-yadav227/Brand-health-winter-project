@@ -13,7 +13,7 @@ os.environ.setdefault("HF_HOME", str(PROJECT_ROOT / ".cache" / "huggingface"))
 from transformers import pipeline
 
 
-INPUT_FILE = PROJECT_ROOT / "DATA" / "reviews_november_2026_labeled.csv"
+INPUT_FILE = PROJECT_ROOT / "DATA" / "processed" / "reviews_november_2026_labeled.csv"
 MODEL_NAME = "airzipm/sentiment-analysis-muril-v2"
 DEVANAGARI = re.compile(r"[\u0900-\u097F]")
 
