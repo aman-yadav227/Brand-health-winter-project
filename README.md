@@ -4,7 +4,7 @@ made by- Aman Yadav
 
 ## Platforms
 - Focal brand: Netflix
-- Competitors: ZEE5 and Amazon Prime Video
+- Competitors: JioHotstar and Amazon Prime Video
 
 ## Project question
 How does Netflix compare with jio hotstar and Amazon Prime Video on brand health?
@@ -13,11 +13,23 @@ How does Netflix compare with jio hotstar and Amazon Prime Video on brand health
 To be confirmed from the project brief and dataset.
 
 ## Dataset
-To be selected. I will check the dataset description, columns, date, and licence before using it.
+The project contains 12,665 Google Play reviews from India dated November 1–30, 2026: Netflix (7,188), JioHotstar (2,997), and Amazon Prime Video (2,480). The raw reviews are in `DATA/raw/reviews_november_2026.csv`. Apple's public review feed did not return November reviews for these apps, so this analysis currently uses Google Play data only.
+
+## Sentiment processing
+`DATA/reviews_november_2026_labeled.csv` adds a rating-based sentiment label. `NOTEBOOK/label_text_sentiment.py` creates `DATA/reviews_november_2026_processed.csv` with language, text sentiment, and model confidence columns. Text sentiment was generated for 9,365 reviews identified as English, Hindi, or Hinglish; 3,300 reviews in other or uncertain languages are left without a text sentiment label. Model predictions are preliminary and should be checked on a sample before drawing conclusions.
+
+To reproduce text sentiment processing on the project environment:
+
+```bash
+python3.12 -m venv .venv-sentiment
+source .venv-sentiment/bin/activate
+python -m pip install -r requirements-sentiment.txt
+python NOTEBOOK/label_text_sentiment.py
+```
 
 ## Project question
 
-How do Google Play Store reviewers compare Netflix, ZEE5, and Amazon Prime Video across key content, subscription, and app experience themes?
+How do Google Play Store reviewers compare Netflix, JioHotstar, and Amazon Prime Video across key content, subscription, and app experience themes?
 
 ## Questions to explore in the reviews
 
