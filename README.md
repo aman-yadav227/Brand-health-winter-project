@@ -42,21 +42,6 @@ README.md
 
 The text model labelled 9,365 English, Hindi, and Hinglish reviews (9,039 English, 285 Hinglish, and 41 Hindi). The remaining 3,300 reviews were classified as other or uncertain language and have blank text sentiment. These model predictions are preliminary: review a sample before treating them as confirmed findings.
 
-## Run the pipeline
-
-The sentiment model setup below is for the project's Intel Mac environment with Python 3.12. From the project folder, run:
-
-```bash
-python3.12 -m venv .venv-sentiment
-source .venv-sentiment/bin/activate
-python -m pip install -r requirements.txt
-python scripts/label_rating_sentiment.py
-python scripts/label_text_sentiment.py
-```
-
-The text script saves checkpoints in `DATA/processed/reviews_november_2026_processed.csv` as it works, and can reuse completed labels after an interruption. The model files are cached under `.cache/` and are not part of GitHub.
-
-To preview a small sample of model predictions, run `python scripts/preview_sentiment_sample.py`. To collect the November review data again, run `python scripts/collect_reviews.py`; this refreshes the raw CSV from the available store feeds.
 
 ## Themes to examine
 
