@@ -1,0 +1,151 @@
+﻿sample_id,app,review_text,manual_sentiment,manual_themes,notes
+R001,JioHotstar,very Bad Experience,negative,general,Guided practice
+R002,JioHotstar,good 👍,positive,general,Guided practice
+R003,JioHotstar,good 👍😊😊😊😊😊,positive,general,Guided practice
+R004,Netflix,love it,positive,general,Guided practice
+R005,Netflix,The best OTTplatform I have ever seen,positive,general,Guided practice
+R006,Amazon Prime Video,to many ads,negative,ads,Guided practice
+R007,Netflix,Nice,positive,general,Guided practice
+R008,Netflix,A very nice platform to watch movies and webseries,positive,general,Guided practice
+R009,Netflix,"It's one of my favorite international shows so far this year! This one kept me in binge cycle. I am one of those people who totally enjoy something different, and it seems that the only way you are going to get it anymore is to watch something out of my realm. way to go 5 stars from me.",positive,entertainment,Guided practice
+R010,Amazon Prime Video,"Great service , FANTASTIC MOVIE APP",positive,general,Guided practice
+R011,Amazon Prime Video,good,positive,general,Guided practice
+R012,Amazon Prime Video,Unethical practice of changing the terms of contract in the middle of subscription.I bought the subscription last year for ad free content and then they started showing ad for even existing subscriptions.Now the number of ads are increasing everyday.They are making it so annoying that people will have to pay extra after paying for prime anyways.,negative,ads;subscription_value,Guided practice
+R013,JioHotstar,ye bahut achcha app Hai Jiohotstar jaise ki ma ne bola bacche ko ki jio mere Lal vaise hi jio hotstar bus main yahi kahana chahti hun 👍🏻,positive,general,Guided practice
+R014,Amazon Prime Video,Excellent selection of shows and movies!,positive,content_library,Guided practice
+R015,Netflix,the best,positive,general,Guided practice
+R016,Netflix,They kind of overdid the whole breaking the fourth wall charm and I still can't get over Henry Cavill being Sherlock (quite the miscast if you ask me). But it's still fun.,positive,entertainment,Guided practice: Mixed opinion
+R017,Netflix,Was watching The Resident and now it has dissapeared.,negative,content_library,Guided practice
+R018,Amazon Prime Video,good,positive,general,Guided practice
+R019,Netflix,Great 👍,positive,general,Guided practice
+R020,Netflix,"absolutely great movies and shows ..but some series are not avaailable which are my favourite,but qualoty and netfilx is good..",positive,content_library,Guided practice: Mixed opinion
+R021,JioHotstar,worst app so many ads everytime,negative,ads,Guided practice
+R022,Amazon Prime Video,super,positive,general,Guided practice
+R023,Amazon Prime Video,this app is one of the best app that i need in last 3years,positive,general,Guided practice
+R024,Amazon Prime Video,"Prime Video is a Great mix of hit original series, blockbuster movies, and handy X-Ray trivia that lets you check cast and soundtrack info mid-scene.",positive,content_library,Guided practice
+R025,Amazon Prime Video,constant buffer and slow response. what am I paying for here.,negative,stability_playback;subscription_value,Guided practice
+R026,Netflix,really nombar 1 Netflix,positive,general,Guided practice
+R027,Netflix,it could have more shows in it and bring back the games where you can interact and play a show/movie,neutral,content_library,Guided practice: Request for interactive games
+R028,JioHotstar,Biased Show Big Boss Only Promoting their PR Contestant & Their Colours Face,negative,general,Guided practice: Complaint about show bias
+R029,Netflix,Netflix remove pakges this is the freee appp,negative,subscription_value,Guided practice
+R030,Netflix,love it,positive,general,Guided practice
+R031,Amazon Prime Video,i love it but no olsen twins movies here in the Philippines,positive,content_library,"Guided practice: Mixed opinion, mentions Philippines"
+R032,Amazon Prime Video,too much of ads please ads leased,negative,ads,Guided practice
+R033,Amazon Prime Video,"can't find my stuff, and can't find the customer service area that I need to help find it",negative,usability_discovery,Guided practice: Customer support hard to find
+R034,JioHotstar,Hotstar where is the hot and star but everything cold. So many ads during everything so paid extra of my hard earned money but now so many ads inside the series like heart star 3 which seriously irritating. dont take people for granted. will stop watching in order for my peace for mind. good bye,negative,ads;subscription_value,Guided practice
+R035,JioHotstar,"why this app automatically comments on my behalf in live shows like bigg boss , every time I saw the comment section there something written using my profile, How's it possible I think they need some trp for partucular shows but Please stop this nonesense 🙏 and lots of adds they are showing",negative,ads,Guided practice: Automatic comments complaint
+R036,Netflix,this movie is so good,positive,entertainment,Guided practice
+R037,Netflix,Needs new categories but its a great app!,positive,content_library,Guided practice: Mixed opinion
+R038,JioHotstar,nice app ever,positive,general,Guided practice
+R039,Amazon Prime Video,good,positive,general,Guided practice
+R040,Amazon Prime Video,"Too Much Adds ! i thought Amazon earning in E-commerce , They are earning More with Adds , even a 1499 plan had too Much adds ! then what should be preferable plan for Mobile ? ... getting irritation with this nonsense adds",negative,ads;subscription_value,Guided practice
+R041,Netflix,love Netflix especially Netflix n chill w my finacee💯❤,positive,general,Guided practice: Enjoying watching together
+R042,JioHotstar,it was never good to begin with now it has become the worst,negative,general,Guided practice
+R043,Netflix,good,positive,general,Guided practice
+R044,Amazon Prime Video,great,positive,general,Guided practice
+R045,Netflix,good experience I like it,positive,general,Guided practice
+R046,Amazon Prime Video,Crashes a lot and makes you watch ads everytime it reconnects then crashes again.,negative,stability_playback;ads,Guided practice
+R047,Amazon Prime Video,Too many commercials. Should've stuck with cable.,negative,ads,Guided practice
+R048,Amazon Prime Video,excellent,positive,general,Guided practice
+R049,JioHotstar,it's to fantastic,positive,general,Guided practice
+R050,Amazon Prime Video,Worst app experience in settings section. Need to do phd to add a device like TV to prime video.,negative,usability_discovery;device_compatibility,Guided practice: Difficult to add a TV in settings
+R051,Amazon Prime Video,"Very bad app, always closes automatically when I try to use it.",negative,stability_playback,Guided practice: App closes automatically
+R052,Amazon Prime Video,"ads even after taking a subscription, that too not every movies are available to watch for free...",negative,ads;subscription_value;content_library,Guided practice: Ads after paying and limited free titles
+R053,JioHotstar,This is for Rohit Naidu patnam,unclear,unclear,Guided practice: Unrelated or unclear reference to a person
+R054,Netflix,This movie is wonderful! Its funny and fun!,positive,entertainment,Guided practice
+R055,Netflix,It's okay. It is what it is. It's better than YouTube's app. I don't really know if that is a complement.,neutral,general,Guided practice: Mixed or uncertain comparison with YouTube
+R056,Amazon Prime Video,Paying for prime and still have adverts? Disgusting 🤢,negative,ads;subscription_value,Guided practice
+R057,Netflix,The app is always 👌🏾,positive,general,Guided practice
+R058,JioHotstar,most worst app,negative,general,Guided practice
+R059,Netflix,The best movie in history and never see before I would love this movie. To live forever. in Netflix the dream come true .,positive,entertainment,Guided practice
+R060,Amazon Prime Video,why the ads when already paid for subscription... its not a good way to earn money,negative,ads;subscription_value,Guided practice
+R061,Amazon Prime Video,"SOOO MANY ADS! When you watch a tv show they dont put as many in season 1, but now im on season 5 of a show and the ads are SSOOOO much more often per episode and waay longer, like 2-3 minutes each time. AND I PAY FOR THE DAMN THING? They know once you've made it through so many seasons of something you're committed to the show and more likely to sit through it. Amazon and their scummy sleazy tactics will never cease to amaze me with how low they'll go",negative,ads;subscription_value,Guided practice
+R062,JioHotstar,first uninstall the app....ads app.....worst worst apps please don't purchase one month access,negative,ads;subscription_value,Guided practice: Warns against purchasing access
+R063,Netflix,"Wow, I love this NFL on Netflix.",positive,entertainment,Guided practice: Enjoys NFL on Netflix
+R064,Netflix,good,positive,general,Guided practice
+R065,JioHotstar,good,positive,general,Guided practice
+R066,Amazon Prime Video,unable watch in full screen due to x-ray option,negative,usability_discovery,Guided practice: X-ray blocks full screen
+R067,Amazon Prime Video,Too many adds and some of the movies are available for free on other similar platforms,negative,ads;content_library;subscription_value,Guided practice
+R068,Amazon Prime Video,For Tv this is the worst No option to change the language by default language is coming. in settings preferred streaming language is Hindi. But when watching the movie the language is southern. But in the Mobile and Tablet option is there to change language to Hindi.,negative,device_compatibility;usability_discovery,Guided practice: Hindi audio selection unavailable on TV
+R069,Amazon Prime Video,hindi audio options are not showing for Because this is my first life show even when app is showing that it is dubbed in hindi and Telugu,negative,content_library,Guided practice: Advertised Hindi audio missing
+R070,Amazon Prime Video,this very nice 🤫😏,positive,general,Guided practice
+R071,Amazon Prime Video,Good good always good nice entertainment otg all shows are enjoying by all the people keep going 😃 enjoyed enjoying,positive,entertainment,Guided practice: Enjoys the shows
+R072,Netflix,good,positive,general,Guided practice
+R073,Netflix,"I usually have no problem watching frfofm the app on my laptop, but today it will not load. The app just keeps spinning and the screen is black",negative,stability_playback,Guided practice: App will not load on laptop
+R074,JioHotstar,BB20 is the reason.. where is Qazi live feed me itna kuch hota qazi ki baate joh bb20 me makers cut kar dete hai aur faltu ke mudde dikha rahe hai😡,negative,entertainment,Guided practice: Complains about show editing
+R075,JioHotstar,"Very Disappointing Experience – Too Many Ads! Hotstar has excessive ads, even with a paid subscription. Frequent interruptions ruin the viewing experience. Major Drawbacks: Too many ads during content. Frequent buffering and app lag. High subscription costs. Limited content availability. Poor value for money. Overall, good content but a disappointing experience. Users pay to watch shows, not endless advertisements. Please reduce ads and improve the app!",negative,ads;subscription_value;stability_playback;content_library,"Guided practice: Buffering, price and limited titles also mentioned"
+R076,Netflix,a like the Netflix,unclear,unclear,Guided practice: Meaning is ambiguous
+R077,Amazon Prime Video,"Disappointed with how Prime has been downgraded. After paying ₹1,500, we still get forced ads—charging extra for an ad-free pack feels unfair when they could have just offered an ad-free base plan. On top of that, Amazon Music is no longer properly bundled like before and requires a separate charge, and most good movies are locked behind extra add-on subscriptions. Feels like paying full price for a half-baked service.",negative,ads;subscription_value;content_library,Guided practice: Titles locked behind add-ons
+R078,JioHotstar,worst app,negative,general,Guided practice
+R079,JioHotstar,"I am subscriber since pas 4 years or so. I often see that compared to prime, apple tv or Netflix. it often keeps on buffering and gets stuck. no button for start from beginning and interface is very average UI. even with 300 MBPS connection it lags and quality keeps on deteririoting!",negative,stability_playback;usability_discovery,Guided practice: Buffering and interface complaints
+R080,Netflix,"Disgusting, too much add like you tube. Price increases price from 5.99 to 7.99.And adds also increases. Leave no choice for subscribers.",negative,ads;subscription_value,Guided practice: Price and ads increased
+R081,JioHotstar,phone is lagging by only using this app only,negative,stability_playback,Guided practice: Phone lags while using the app
+R082,Netflix,can't remove payment method 😔 can't add new payment method 😕,negative,subscription_value,Guided practice: Cannot add or remove payment method
+R083,Amazon Prime Video,"Given the membership price, the increased commercial breaks, as well as top titles only being available as rent/buys, I have been increasingly disappointed.",negative,ads;subscription_value;content_library,Guided practice: Titles require rental or purchase
+R084,Amazon Prime Video,good,positive,general,Guided practice
+R085,JioHotstar,"There are too many ads in this app. While some ads are okay, I'm seeing more ads than actual movies or series...",negative,ads,Guided practice
+R086,Netflix,Brilliant.,positive,general,Guided practice
+R087,Amazon Prime Video,"such a terrible experience, even if i subscribe and my money is detected still i am not able to watch or open as it is asking again for subscription. will never ever spent money for this terrible app",negative,subscription_value,Guided practice: Paid subscription still asks for access
+R088,JioHotstar,i cut the rating because you makers hotstar cut the positive and good things of Qazi Touqeer. WE AS QAZI TOUQEER FANS HIS SCREEN TIME BACK.,negative,entertainment,Guided practice: Complaint about show editing and screen time
+R089,Netflix,Very eye opening about AI and it's abilities to do as it wants to,positive,entertainment,"Guided practice: Positive reaction to AI topic, context uncertain"
+R090,Netflix,nice,positive,general,Guided practice
+R091,Amazon Prime Video,Rename as Prime Rental and Ad Services......Just Ads unless u pay 2000 bugs....Then also good movies u have to rent....Just money making no Viewer comfort in this OTT App....Dnt knw why government does not ban such apps and OTT Providers,negative,ads;subscription_value;content_library,Guided practice: Rental charges for movies
+R092,Amazon Prime Video,"hard to find what u want. ufc deserves is own section, watching live fights on mobile is annoying, messes up constantly, hard to get it to stay in full-screen, switches back to vertical for no reason. have to restart to keep watching live",negative,usability_discovery;stability_playback,"Guided practice: Hard to find content, full screen switches and playback requires restart"
+R093,Netflix,Nice,positive,general,Guided practice
+R094,Netflix,This muvie shows the real bond within family!!,positive,entertainment,Guided practice: Appreciates the family story
+R095,JioHotstar,"jio promoted, if you are seeing rating. they are giving me the same stuff that I don't to see................ this is ridiculous when some app want to update their feedback in 500 words.",negative,content_library,"Guided practice: Repeated unwanted content, possibly recommendations"
+R096,JioHotstar,lot's of lag issues in live stream with biggboss,negative,stability_playback,Guided practice: Live stream lag
+R097,JioHotstar,good app,positive,general,Guided practice
+R098,Netflix,great series with a lot of old and new faces I'll give it 5 stars,positive,entertainment,Guided practice: Enjoys the series
+R099,JioHotstar,This rating for cutting Good things of Qazi Touqeer Very worst for name of reality show fooling people and their sentiments they promote their contestant and use those contestants who loved by the audience for trp and money and after few days it's not reality show its become show where all things r fixed,negative,entertainment,Guided practice: Complaint about reality show editing
+R100,JioHotstar,app performance has become so worse that can't even watch a 5min video at one go. the video gets paused again and again multiple times. every second I just have to resume the video. if the show is of 20 mins atleast 50 to 60 times I just have to resume the video. it is very annoying and frustrating. once you resume video then add appears. I'm not gonna take subscription anymore. i regret and this app is totally waste. I wish I could get my money back and also I wish I could give 0 ratings 🤬😡,negative,stability_playback;ads;subscription_value,"Guided practice: Repeated pauses, ads and regret about paying"
+R101,JioHotstar,it is has not that match kdramas,negative,content_library,Guided practice: Wants more K-dramas
+R102,Amazon Prime Video,"too many ads. you can't watch without 2mins of ads every 5 mins. don't want so many ads, pay more, and still get ads. Do better Bezos.",negative,ads;subscription_value,Guided practice: Ads despite paying
+R103,JioHotstar,it is no nice app specially for cricket,unclear,unclear,"Guided practice: Cricket mentioned, wording ambiguous"
+R104,Netflix,Please tell techies to add a onscreen volume slider(if there is a onscreen slider for brightness why not volume?) And also add option to skip Intros for series(Not 'skip' button for intro.But a general option in the app menu to skip to skip Intro altogether.Replace it with a black fade transition or something).Its annoying AF to manually skip loud Intros for umpteenth time when Binge watching,negative,usability_discovery,Guided practice: Requests volume slider and automatic intro skipping
+R105,JioHotstar,bad app,negative,general,Guided practice
+R106,Amazon Prime Video,I really like prime they have a great movie selection and they movie are so clear and on point...keep on doing your thing prime......... stay up 👊🏾😇💚,positive,content_library,Guided practice: Praises movie selection and picture quality
+R107,JioHotstar,Good app with great entertainment options. Smooth streaming and more improvements in performance would make the experience even better. Keep up the good work!But Advertisement kill Much time while Watching Pictures,neutral,entertainment;stability_playback;ads,Guided practice: Mixed praise and suggestions about performance and ads
+R108,JioHotstar,bad service app,negative,general,Guided practice: Service complaint without specific support issue
+R109,Amazon Prime Video,"On Honor V5 Magic, the screen color is not the same for the outer screen and inner screen. Other apps like Netflix, YouTube, TikTok, etc are normal.",negative,device_compatibility,Guided practice: Assistant suggestion: screen color differs on a specific phone
+R110,JioHotstar,More ads playing,negative,ads,Guided practice
+R111,JioHotstar,ads are more than the content,negative,ads,Guided practice
+R112,Amazon Prime Video,this app is amazing but i have given only 4 stars out of 5 because of ads they should reduce the amount of ads but overall the app is good 👍,positive,ads,Guided practice: Assistant suggestion: overall praise with an ad complaint
+R113,JioHotstar,too many ads it's annoying,negative,ads,Guided practice
+R114,Netflix,the best but when I play a movie it takes time to load,positive,stability_playback,Guided practice: Mixed opinion
+R115,Amazon Prime Video,The app doesn't update properly when it comes to keeping up with which episode I am on. It will keep going back to a random season/episode that I'm already WAY past. It also lags horribly.,negative,stability_playback,Guided practice: Episode tracking and lag; no ads mentioned
+R116,JioHotstar,please free movies,neutral,subscription_value,Guided practice: Request for free movies
+R117,JioHotstar,when I am live see my mobile is switch off example cricket or bigboss live i will see my mobile is switch off,negative,stability_playback,Guided practice: Phone switches off during live viewing; cause unclear
+R118,JioHotstar,good app,positive,general,Guided practice
+R119,Amazon Prime Video,last one week the App worked properly after month error but again it is getting off after opening App in 10 to fifteen secunds it's very frastrating comparing to other apps,negative,stability_playback,Guided practice: App closes after opening
+R120,Netflix,love it,positive,general,Guided practice
+R121,JioHotstar,bb20 not a reality show. it's a fixing with PR client show. makers not LISTENING naturally audience's voice's and bb20 show hit because of Qazitauqeer and makers cut him screen time in main episode and makers fully trying to up lifting PR contestant. last one line in NO QAZI TAOUQEER NO BIGG BOSS 20 !,negative,entertainment,Guided practice: Complaint about show editing
+R122,JioHotstar,jio Hotstar is the best app,positive,general,Guided practice
+R123,JioHotstar,good,positive,general,Guided practice
+R124,Netflix,good,positive,general,Guided practice
+R125,Amazon Prime Video,only had a small problem when I missed payment caused by bank account that was attached to my prime video account got mistakenly declined multiple times even though nothing was actually wrong with the details on it,negative,subscription_value,Guided practice: Payment declined
+R126,JioHotstar,that was so amazing app,positive,general,Guided practice
+R127,JioHotstar,Good app and good service ⚡🐎,positive,general,Guided practice
+R128,Netflix,it's a fun act to experience,positive,entertainment,Guided practice: Enjoyable act
+R129,Netflix,love it,positive,general,Guided practice
+R130,Amazon Prime Video,It's good but it lacks some essential features like night mode and it suddenly corrupts all downloads sometimes. displaying download error.,neutral,usability_discovery;stability_playback,"Guided practice: Mixed praise, missing night mode and download errors"
+R131,Netflix,Great!,positive,general,Guided practice
+R132,JioHotstar,Too much ads in every series.,negative,ads,Guided practice
+R133,JioHotstar,latest update version has been worst app is not working properly and after reinstalling I am unable to login to my account it is showing network problem. kindly resolve the technical glitch as soon possible.,negative,stability_playback;account_management,"Guided practice: Update, network and login problems"
+R134,JioHotstar,Their is no option to see the cast of any movie or series.,negative,usability_discovery,Guided practice: Requests access to cast information
+R135,Netflix,"they could have classic movies, more horror",neutral,content_library,Guided practice: Request for more genres
+R136,Netflix,good,positive,general,Guided practice
+R137,Amazon Prime Video,ok not the best,neutral,general,Guided practice
+R138,JioHotstar,Please add matches of icc men's world cup 2023,neutral,content_library,Guided practice: Request for cricket matches
+R139,Netflix,the Greatest of All Time,positive,general,Guided practice
+R140,Amazon Prime Video,bahut achchha,positive,general,Guided practice
+R141,Amazon Prime Video,"I have been a loyal member for more than 10 years, but recently the number of advertisements has increased significantly. It feels like the focus has shifted from providing a good customer experience to making more money through advertisements. As a long-time member, I am genuinely disappointed with this change. I expected better value and a more premium experience from my membership. If this continues, I have decided not to renew my membership once it expires. I hope you will take my feedback.",negative,ads;subscription_value,Guided practice: Considering cancelling membership
+R142,Netflix,never find some movies when searching them.,negative,usability_discovery,Guided practice: Cannot find movies in search
+R143,JioHotstar,Very nice 👌 and good 👍 👌,positive,general,Guided practice
+R144,Netflix,love watching Netflix just would like to see more movies or shows I like instead of all these foreign,positive,content_library,"Guided practice: Mixed opinion, asks for more preferred titles"
+R145,JioHotstar,Stop Torturing Scout,negative,unclear,Guided practice: Meaning and reference to Scout unclear
+R146,Amazon Prime Video,very very super app,positive,general,Guided practice
+R147,JioHotstar,"जिओ हॉटस्टार के ऊपर डाउनलोड के ऑप्शन का कोई मतलब ही नहीं है। अगर हम कोई वीडियो डाउनलोड करते हैं और उस वीडियो को प्ले करते हैं नेटवर्क ऑफ होने पर तो वह वीडियो चलता ही नहीं है । और यदि हम नेटवर्क ऑन रखकर वीडियो को प्ले करते हैं तो नेटवर्क उतना ही खर्च होता है जितना नॉर्मल वीडियो प्ले करने में होता है। फिर डाउनलोड ऑप्शन का मतलब ही क्या रह गया ,क्या बेवकूफ बनाकर डाटा खपत की जाती है।",negative,stability_playback,Guided practice: Offline downloads fail or still use network data
+R148,Netflix,good,positive,general,Guided practice
+R149,Amazon Prime Video,"there is no way to report problems with videos and sound and whatever which I find a lot of problems lately but no way to report them. And now your choices being taken away with sensors to, bad language and other cuts to movies without any information about this net worth of membership if this is going to happen all the time",negative,stability_playback;usability_discovery,"Guided practice: Video and sound problems, no way to report them, and unexplained cuts"
+R150,Netflix,good,positive,general,Guided practice

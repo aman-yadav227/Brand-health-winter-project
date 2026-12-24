@@ -1,0 +1,61 @@
+﻿sample_id,app,review_text,manual_themes,manual_sentiment,notes,annotation_source
+A001,Netflix,Great acting...just a wonderful feel good movie.,entertainment,positive,Praises acting and the movie,AI-assisted review
+A002,Amazon Prime Video,Can watch stuff and other premium video services and love the life style channels.,content_library,positive,Mentions premium services and lifestyle channels,AI-assisted review
+A003,Amazon Prime Video,Great,general,positive,,AI-assisted review
+A004,Netflix,Good content and streaming but watching anything with subtitles is a travesty not a single correct conversation even the names and numbers are incorrect. It's 2026 and this is the poor excuse of translation... do better this is just pathetic.,content_library,negative,Subtitle translation is inaccurate despite praise for content and streaming,AI-assisted review
+A005,Amazon Prime Video,nice.,general,positive,,AI-assisted review
+A006,Amazon Prime Video,good,general,positive,,AI-assisted review
+A007,Amazon Prime Video,so good except sometimes when I try to pause what I'm watching it doesn't work,stability_playback,positive,Generally positive with a pause control issue,AI-assisted review
+A008,Amazon Prime Video,I can't download the prime account,unclear,negative,Download request refers to an account; exact issue unclear,AI-assisted review
+A009,JioHotstar,best haii,general,positive,,AI-assisted review
+A010,JioHotstar,Bb 10 telugu baised show,entertainment,negative,Calls the show biased,AI-assisted review
+A011,Netflix,great app,general,positive,,AI-assisted review
+A012,Amazon Prime Video,I love Prime Video.,general,positive,,AI-assisted review
+A013,JioHotstar,i am a jio subscriber but now hot star shows subscribe option why,subscription_value,negative,Existing subscriber sees a subscribe prompt,AI-assisted review
+A014,Netflix,love it,general,positive,,AI-assisted review
+A015,JioHotstar,doesn't work properly,stability_playback,negative,App does not work properly,AI-assisted review
+A016,Netflix,some movie is amazing,entertainment,positive,Praises a movie,AI-assisted review
+A017,JioHotstar,"after updating the country code is not working, India code is not visible.... no option to do",usability_discovery,negative,Country code selection missing,AI-assisted review
+A018,Netflix,lacks latest movies. i thought it had cenema vibes,content_library,negative,Wants recent movies,AI-assisted review
+A019,Netflix,this is not goog app,general,negative,,AI-assisted review
+A020,Netflix,Excellent,general,positive,,AI-assisted review
+A021,Amazon Prime Video,after paying still lots of adds.,ads;subscription_value,negative,Ads after payment,AI-assisted review
+A022,Amazon Prime Video,really love your app,general,positive,,AI-assisted review
+A023,Netflix,I dont watch anything else. I enjoy the programming tremendously.,entertainment,positive,Enjoys programming,AI-assisted review
+A024,Netflix,I simply love it but have limited time so I can watch it during vacations only,general,positive,,AI-assisted review
+A025,JioHotstar,very good 👍🏻,general,positive,,AI-assisted review
+A026,Amazon Prime Video,suparb,general,positive,,AI-assisted review
+A027,JioHotstar,aads ki problems he ek sath 3 4 ads aa jate he vo bhi 1.1 minutes k,ads,negative,Several long ads together,AI-assisted review
+A028,JioHotstar,very nice and beautiful 😍 🤩 👌,general,positive,,AI-assisted review
+A029,Amazon Prime Video,after taking membership showing ads . people should uninstall and use YouTube,ads;subscription_value,negative,Ads after membership,AI-assisted review
+A030,Amazon Prime Video,worst app. hell lot of overpriced and then also add hate it,ads;subscription_value,negative,Overpriced and ads,AI-assisted review
+A031,Amazon Prime Video,good app,general,positive,,AI-assisted review
+A032,JioHotstar,"I purchased a subscription for ₹149, but the episodes are not downloading.",subscription_value;stability_playback,negative,Paid subscription and episode downloads fail,AI-assisted review
+A033,Amazon Prime Video,good,general,positive,,AI-assisted review
+A034,JioHotstar,paise leke koi cricket match nahi dete hai,subscription_value;content_library,negative,Paid but cricket matches unavailable,AI-assisted review
+A035,JioHotstar,good,general,positive,,AI-assisted review
+A036,Netflix,I love it so much and there's a kid Channel as well so every can enjoy.,content_library;entertainment,positive,Enjoyment and kids channel,AI-assisted review
+A037,JioHotstar,very worst because 3 ads per 10 to 15 minutes....what jio wants to done with this...I really worried whole enjoying like my kind of middle class can't enjoy without add from this kind tycoooooooooon ambani app,ads,negative,Frequent ads interrupt viewing,AI-assisted review
+A038,Amazon Prime Video,ask money even after buying a premium subscription and even show ads in that,ads;subscription_value,negative,Extra money and ads after premium purchase,AI-assisted review
+A039,JioHotstar,Exilent,general,positive,,AI-assisted review
+A040,Netflix,i am so happy with this aap,general,positive,,AI-assisted review
+A041,Netflix,i can't sign in always said something went wrong!!!!!!!!!!,account_management,negative,Repeated sign-in failure,AI-assisted review
+A042,JioHotstar,nice,general,positive,,AI-assisted review
+A043,Netflix,"You are the worst streaming app, You guys not only decided to get rights to the SECOND season of the loud house and the third but didn't include season 1 the whole introduction to these characters and the best season in my opinion and also you guys say that you have five seasons of Henry danger but you only have four because season 4 isn't included so I had to switch to Paramount and deal with its buffering and also I get making it so people can't record stuff but why is screenshots not allowed?",content_library;usability_discovery,negative,Missing seasons and screenshot restrictions,AI-assisted review
+A044,JioHotstar,love for scout OP,entertainment,positive,Appreciates a show participant,AI-assisted review
+A045,Amazon Prime Video,too much ads after payment.,ads;subscription_value,negative,Ads after payment,AI-assisted review
+A046,Netflix,new stuff god stuff i hope,unclear,unclear,Incomplete request or hope for new material,AI-assisted review
+A047,Amazon Prime Video,"Excellent with a wide variety of choices in one place. However, like others the algorithm is unsophisticated and had a string writing to promoting what Amazon gets paid to promote, rather then what the customer might enjoy most",content_library;usability_discovery,neutral,"Variety praised, recommendations criticized",AI-assisted review
+A048,JioHotstar,yesterday I took subscription but today it's not opening anymore. what I can do with it!,subscription_value;stability_playback,negative,Subscription taken but app will not open,AI-assisted review
+A049,Netflix,Best,general,positive,,AI-assisted review
+A050,JioHotstar,"All biased people own this channel. Big boss 20 became hit due to Qazi but instead of showing him and appreciating his efforts, they are sidelining him. So ungrateful.",entertainment,negative,Criticizes show editing and treatment of a participant,AI-assisted review
+A051,Netflix,great shows but prices are getting ridiculous and WWE smackdown is not available in U.S,content_library;subscription_value,negative,Prices and missing sports content,AI-assisted review
+A052,JioHotstar,qazi bhai ka screen time katne ke liye tum ye hi deserve karte ho,entertainment,negative,Complaint about a participant's screen time,AI-assisted review
+A053,Amazon Prime Video,I gotta confirm 3 ways and still use the password to sign into the tv from my phone. just let me put in my password on the tv you bunch of loser yahoos,account_management;usability_discovery,negative,Cumbersome TV sign-in,AI-assisted review
+A054,Netflix,Great streaming service. The price is getting to the point where if it goes up again I'll drop it. but it's still worth it. there are so many streaming services now to choose from,subscription_value,positive,"Currently worth it, with a price concern",AI-assisted review
+A055,Netflix,the best place to watch movies,general,positive,,AI-assisted review
+A056,Netflix,Superb quality and,general,positive,Positive but incomplete,AI-assisted review
+A057,JioHotstar,not opening:(,stability_playback,negative,App will not open,AI-assisted review
+A058,Amazon Prime Video,The ad works in any case but movies don't work on slow internet,ads;stability_playback,negative,Ads work while movies fail on slow internet,AI-assisted review
+A059,Amazon Prime Video,iv subscribed to prime on my phone how come I have to subscribe again on my smart tv after signing in this is not how subscription works 👎,subscription_value;device_compatibility;account_management,negative,TV asks for a new subscription after sign-in,AI-assisted review
+A060,JioHotstar,very good app,general,positive,,AI-assisted review

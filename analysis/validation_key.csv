@@ -1,0 +1,151 @@
+﻿sample_id,review_id,app,rating,text_language,model_sentiment,model_score,suggested_themes
+R001,8bd68f7a-fa71-43e6-ae03-0ecd44ac1d1e,JioHotstar,1,English,negative,0.9935,
+R002,4df2b47c-b038-436b-8c9e-6f92a6233410,JioHotstar,5,English,positive,0.9820,
+R003,36b0a836-f641-4d8b-9a1c-7f5c5086b17c,JioHotstar,4,English,positive,0.9820,
+R004,89112dc9-e695-421f-b687-b3dcc7e36d2d,Netflix,5,English,positive,0.9957,
+R005,0c82b7f3-45be-428c-af23-f155d546df69,Netflix,5,English,positive,0.9940,
+R006,310ded1d-65c2-4269-9478-4417db74d640,Amazon Prime Video,4,English,positive,0.6979,ads
+R007,83191b48-61b9-4af6-b629-998d2e53afd6,Netflix,5,English,positive,0.9950,
+R008,7b332689-29dd-4098-8419-780027e9ebce,Netflix,5,English,positive,0.9959,content_library
+R009,b36b7ccc-b393-4fe1-a5c0-5c48ec15bd50,Netflix,5,English,positive,0.9960,content_library;entertainment
+R010,88d55bef-1d70-4e07-b8b0-a0411f9148cf,Amazon Prime Video,5,English,positive,0.9874,
+R011,3cde9ac3-1d20-4dd1-a3a1-ca504bef3f89,Amazon Prime Video,4,English,positive,0.9949,
+R012,6bdeabd7-46e5-4b37-b317-fd2a5fa1a451,Amazon Prime Video,1,English,negative,0.9956,content_library;subscription_value;ads
+R013,25296d8e-95fb-4710-82ec-3c8050a65fdb,JioHotstar,4,Hinglish,neutral,0.8622,
+R014,153197ec-34a3-4b1a-bf38-2d88a053ed23,Amazon Prime Video,5,English,positive,0.9958,content_library
+R015,9099c54a-8bae-4845-b535-a835a48d9a08,Netflix,5,English,positive,0.9958,
+R016,e8e2ce10-23c9-4363-91be-8ad32d2ac4e6,Netflix,3,English,positive,0.8785,
+R017,5b58900d-1231-40f9-85b0-f5d915aa42f6,Netflix,1,English,negative,0.9778,
+R018,4375f26f-ae46-41f1-92b6-8fc7923355b6,Amazon Prime Video,5,English,positive,0.9949,
+R019,89b838e0-da9e-4878-90bc-fd58bcfa55e7,Netflix,5,English,positive,0.9772,
+R020,8303a43d-9f0b-4502-ade2-56f167f53004,Netflix,5,English,positive,0.9955,content_library
+R021,b29857ab-065f-492b-a70e-694e87bf9e0e,JioHotstar,1,English,negative,0.9964,ads
+R022,1a7c813f-08de-4e54-a841-a6f7bac0c46e,Amazon Prime Video,5,English,positive,0.9903,
+R023,0a83965b-04c8-482f-978c-e946975db1f0,Amazon Prime Video,5,English,positive,0.9956,
+R024,bf0dc1a1-60ce-4c21-8640-4dff8bbb1d35,Amazon Prime Video,5,English,positive,0.9959,content_library;device_compatibility
+R025,c3781ce8-9567-4ab0-840d-686668c657d9,Amazon Prime Video,1,English,negative,0.9958,stability_playback
+R026,99844d44-333d-46cb-8f5b-72c4d1aa63c6,Netflix,5,English,negative,0.9331,
+R027,da95b494-627c-4a86-bf21-d82786afd952,Netflix,5,English,positive,0.9843,content_library
+R028,73bbcca4-4285-4ddc-9935-08f0b2c95ddb,JioHotstar,1,English,neutral,0.9839,
+R029,6011c406-98e0-4490-acdd-4705f017a63c,Netflix,5,English,neutral,0.9772,
+R030,15fd2dcc-f6b4-4abd-baeb-d9d3159b311c,Netflix,5,English,positive,0.9957,
+R031,1c0b5b40-646f-46ee-9b36-93a21ea2ae3f,Amazon Prime Video,4,English,positive,0.9602,content_library
+R032,d4d53d60-24f3-4d6e-8563-ba69143ccdae,Amazon Prime Video,2,English,negative,0.9955,ads
+R033,6e47fd83-434a-489f-b6d2-80150e96ff5f,Amazon Prime Video,1,English,negative,0.9947,
+R034,03397a19-e3b6-4b67-ab56-630c56c5dd32,JioHotstar,1,English,negative,0.9945,content_library;ads
+R035,87fa058e-3e06-4d3f-99c5-de7fd4c70a5a,JioHotstar,1,English,positive,0.6625,content_library;account_management
+R036,d3c5c4a4-4fb8-4619-a446-9f222c5920b8,Netflix,5,English,positive,0.9957,
+R037,e216588f-b3b1-436a-b92c-51b04f0c11d8,Netflix,5,English,positive,0.9865,
+R038,fc378cdc-c3e5-47ce-8359-f0f3b4071610,JioHotstar,5,English,positive,0.9957,
+R039,f7b86c5c-c251-4894-96fb-17de4a9eb1b2,Amazon Prime Video,5,English,positive,0.9949,
+R040,cb7c0087-cfb6-4332-92f3-af18c524ce7e,Amazon Prime Video,1,English,negative,0.9937,subscription_value
+R041,06beb353-d092-4cc2-80e0-faf7997ccd33,Netflix,5,English,positive,0.9448,
+R042,57299588-e628-4752-8ca3-0eafd0750e6b,JioHotstar,1,English,negative,0.9961,
+R043,fc4afa44-d5fb-4a83-9985-5d2d7a3034ad,Netflix,5,English,positive,0.9949,
+R044,2742e65d-90bd-45ad-b5e2-a20ecad98ee0,Amazon Prime Video,5,English,positive,0.9953,
+R045,f6ffa3d1-b3bd-4dd0-a5fc-b9c75448be2c,Netflix,5,English,positive,0.9958,
+R046,14ed434a-482d-45cc-905f-bdb8fb645f4d,Amazon Prime Video,2,English,negative,0.9963,ads;stability_playback
+R047,3b0d08b2-a61c-4135-a2de-ff84be7ab873,Amazon Prime Video,1,English,negative,0.9948,
+R048,fbc389e7-428a-4ec3-8122-90935c0d1f79,Amazon Prime Video,5,English,positive,0.9956,
+R049,5021ec20-fd71-45ae-ba63-7e7cb580c023,JioHotstar,5,English,positive,0.9955,
+R050,0dafee08-856f-4f18-a46c-d0b22358938c,Amazon Prime Video,1,English,negative,0.9954,device_compatibility
+R051,e469bd2e-93d9-40f5-8ac9-8fa9b5f8d69e,Amazon Prime Video,1,English,negative,0.9964,
+R052,d0c51850-ddb8-4518-ba34-eaecf218adfa,Amazon Prime Video,1,English,negative,0.9433,content_library;subscription_value;ads
+R053,56656e50-7146-427c-a63b-b29a06c16acc,JioHotstar,1,English,neutral,0.9842,
+R054,d87483ef-dec3-4f3f-9a71-ca6bde38009d,Netflix,5,English,positive,0.9956,
+R055,1fb6b77b-8893-49e6-9060-bf126bf62cc0,Netflix,3,English,positive,0.5129,
+R056,7773c74e-1d0f-4ffa-9c56-da9430c62557,Amazon Prime Video,1,English,negative,0.9325,
+R057,003c47c0-ca94-40b3-bb3b-9e4910903595,Netflix,5,English,positive,0.6438,
+R058,3b69671c-0e1c-4bdf-adec-68b6803d4dbb,JioHotstar,1,English,negative,0.9963,
+R059,112884ac-77f2-4ecd-8c82-1b52a95a1fac,Netflix,5,English,positive,0.9957,
+R060,ad6a2218-e5ff-41d4-9a8c-fa4aefcf9368,Amazon Prime Video,2,English,negative,0.9939,subscription_value;ads
+R061,1829922e-2e15-42d9-826b-a9129ddc4004,Amazon Prime Video,1,English,negative,0.9189,content_library;subscription_value;ads
+R062,86f34d09-0fe2-4721-8e54-46e944057fe0,JioHotstar,1,English,negative,0.9913,ads
+R063,b159164a-734f-4a34-b08b-73435fee456b,Netflix,5,English,positive,0.9901,
+R064,aaa30936-4da9-4a18-a354-65ba5cf8e510,Netflix,5,English,positive,0.9949,
+R065,ae7901fd-b516-4a3c-a97a-af3d2e0ad653,JioHotstar,5,English,positive,0.9949,
+R066,0b156127-4324-4f1b-910f-6e9c19e82a6e,Amazon Prime Video,1,English,negative,0.9966,
+R067,17843f58-0d1c-4a44-a994-701009b0540f,Amazon Prime Video,1,English,positive,0.9282,content_library
+R068,c85c91f7-30b4-4039-8cff-67364032b589,Amazon Prime Video,1,English,negative,0.9938,
+R069,94d06d62-f0b7-4017-b7af-fc6459930977,Amazon Prime Video,1,English,neutral,0.7042,
+R070,7e431e96-c506-4510-a550-c5a296b325c6,Amazon Prime Video,5,English,positive,0.9922,
+R071,e7fa4b00-a476-4a4a-82a4-8e8bfbb8275a,Amazon Prime Video,4,English,positive,0.9946,content_library;entertainment
+R072,38091718-9090-433f-8533-b709f5183543,Netflix,5,English,positive,0.9949,
+R073,3e8092a5-87e8-4dfe-85db-c04c697fb8c2,Netflix,1,English,neutral,0.7191,
+R074,cc311847-de67-40e0-a948-57c8658c7527,JioHotstar,1,Hinglish,neutral,0.5163,
+R075,f1260e6c-adeb-4ed7-9d5b-dff0ccbb5b52,JioHotstar,3,English,negative,0.9964,content_library;subscription_value;ads;stability_playback
+R076,d665b971-6b60-4e99-9c04-e6ea9ff2ac80,Netflix,5,English,neutral,0.7844,
+R077,56fa618d-7dcc-44c3-8e3c-28ce054c6043,Amazon Prime Video,1,English,negative,0.9966,content_library;subscription_value;ads
+R078,c29c9e42-9917-4ff4-9f38-e4fcc69b6954,JioHotstar,1,English,negative,0.9964,
+R079,fff24046-2dc5-43f3-aa22-f516369b8a9f,JioHotstar,2,English,negative,0.9960,usability_discovery;stability_playback
+R080,4ac96640-c31f-4a6b-a085-339a8a89e1c4,Netflix,1,English,negative,0.9948,subscription_value
+R081,13e4e2bd-1936-4eb9-8ca0-789e649ef893,JioHotstar,1,English,negative,0.9924,
+R082,532e2d40-6d6a-4893-b461-b89555c8a452,Netflix,1,English,neutral,0.6755,subscription_value
+R083,64478972-ab0d-4c38-9ebb-fbf3e068a29d,Amazon Prime Video,3,English,negative,0.9963,subscription_value
+R084,a850f35d-d1fe-4606-b1ca-2ba6aac699c3,Amazon Prime Video,5,English,positive,0.9949,
+R085,f8e1f0b8-be7e-46d8-830c-8f98277f23e1,JioHotstar,1,English,negative,0.9838,content_library;ads
+R086,0a8d6aa6-593e-4c54-9844-82df1718c202,Netflix,5,English,positive,0.9952,
+R087,15884cc5-f92f-4086-a546-e271fc609176,Amazon Prime Video,1,English,negative,0.9965,subscription_value
+R088,fac76e33-d632-40eb-96b6-fe0e07da84ac,JioHotstar,1,English,neutral,0.7394,
+R089,5463ae45-833a-47d1-8a54-6ec7d0dbf923,Netflix,5,English,positive,0.9825,
+R090,50ac3ad5-dfae-4c10-b8fd-b92e90e0191e,Netflix,5,English,positive,0.9951,
+R091,219fe8fd-e098-41c3-a78f-09df8554b022,Amazon Prime Video,1,English,negative,0.6691,content_library;subscription_value;ads
+R092,76edf0af-65ca-4cc3-b96c-b5aac76d2cad,Amazon Prime Video,1,English,negative,0.9960,
+R093,1d9e153b-3d8b-4cc0-81dd-f327e494808e,Netflix,5,English,positive,0.9950,
+R094,3e664cca-fcdb-4197-af50-642d1c26cca6,Netflix,4,English,positive,0.9951,content_library
+R095,f3db3785-8586-4b11-99c2-f70173884f83,JioHotstar,1,English,negative,0.8573,
+R096,209dc972-d727-47b1-b94b-3b0071c60df4,JioHotstar,1,English,negative,0.9936,stability_playback
+R097,0c545a28-1ef0-403e-981c-1f6e95304053,JioHotstar,5,English,positive,0.9956,
+R098,a4580f62-ed96-45b7-8365-8c65d9f509db,Netflix,5,English,positive,0.9956,content_library
+R099,5d81a808-d02b-493d-8c36-451562bf6568,JioHotstar,1,English,negative,0.9718,
+R100,43c37207-0cd8-45e0-9bad-55d702c04a97,JioHotstar,1,English,negative,0.9964,subscription_value
+R101,d94057c0-a20b-4aae-93a8-3ff303e5de37,JioHotstar,3,English,negative,0.9482,
+R102,275e8b13-2bfc-4cd1-b2ee-f74020196dcf,Amazon Prime Video,1,English,negative,0.9895,subscription_value;ads
+R103,e70ee3e8-7dd3-42bb-8243-c0799bcb09d5,JioHotstar,5,English,negative,0.9948,
+R104,620ea9e1-3738-4227-8293-532cbc37777c,Netflix,3,English,negative,0.8783,content_library;entertainment
+R105,11e91e2c-8f75-42a5-88c2-4daef17a938f,JioHotstar,1,English,negative,0.9963,
+R106,9f3e0e31-6380-467f-a2e9-7c1f70499bcb,Amazon Prime Video,5,English,positive,0.9183,
+R107,ef35830c-5c09-4957-8d2e-170bf2683838,JioHotstar,4,English,positive,0.9820,entertainment;ads
+R108,2e5e339b-7c06-4dd6-aa14-c6d353844b31,JioHotstar,1,English,negative,0.9963,
+R109,a90aff44-e98e-4a76-ba5b-bcc2b1e041e3,Amazon Prime Video,1,English,neutral,0.9538,
+R110,3508f1fb-0cfb-4f47-aaf5-55605d3afd0c,JioHotstar,4,English,neutral,0.9443,ads
+R111,c9831a6c-35c1-4a37-b4c3-9e4097382684,JioHotstar,3,English,negative,0.8109,content_library;ads
+R112,a1ee040f-4690-4f85-a46b-e2b8d9608679,Amazon Prime Video,4,English,positive,0.9898,ads
+R113,d997ec9b-124f-4601-a371-d8b2b587442e,JioHotstar,1,English,negative,0.9948,ads
+R114,0e16959a-cc5d-4b00-a0f8-84f495d3e25f,Netflix,4,English,negative,0.6608,
+R115,ba85a8ba-2d91-4214-bd77-5983543ccd5b,Amazon Prime Video,2,English,negative,0.9957,content_library
+R116,538044df-0079-4d53-80aa-49066aea3bf6,JioHotstar,2,English,positive,0.5973,content_library
+R117,8c83f446-acd2-46e3-ab34-4e1d0e49ea15,JioHotstar,1,English,neutral,0.9516,
+R118,677b4e59-278a-4248-85e0-6acb24359a38,JioHotstar,5,English,positive,0.9956,
+R119,95c3bcea-b5fc-4ced-924e-aa26e8e0d460,Amazon Prime Video,1,English,negative,0.9802,stability_playback
+R120,ab6bd34a-6c74-4ae7-85d1-1cccb91881b7,Netflix,5,English,positive,0.9957,
+R121,43f0d725-c628-4666-9f70-f8cdf9af6bd2,JioHotstar,1,English,negative,0.9832,
+R122,fc933274-f1b2-48c3-8ffb-d8d080405504,JioHotstar,5,English,positive,0.9905,
+R123,1805bc8d-5de4-4a1e-8b66-10c2c2d91a9f,JioHotstar,5,English,positive,0.9949,
+R124,a893756f-3401-41b5-99d9-c3ca4dbc76fb,Netflix,5,English,positive,0.9949,
+R125,873f9cb4-7a5d-4bfc-af65-19f55679bc9b,Amazon Prime Video,5,English,negative,0.9962,subscription_value;account_management
+R126,e19dab85-c02d-4b72-a53d-f30a163e4295,JioHotstar,5,English,positive,0.9954,
+R127,9647fa97-df39-4dc0-bad9-a549796065da,JioHotstar,5,English,positive,0.9947,
+R128,7284db73-c5ee-4c0a-b612-1717595c499c,Netflix,5,English,positive,0.9958,
+R129,bd96d396-3dfd-40ce-9a19-a4f1f6cf8490,Netflix,5,English,positive,0.9957,
+R130,181e0b37-a856-4f58-961e-7b9c3909477f,Amazon Prime Video,3,English,negative,0.8966,stability_playback
+R131,429c91ab-319d-4c6f-b787-ea732742ad61,Netflix,5,English,positive,0.9924,
+R132,ddc4c398-785f-4741-b4a9-7295acb445e7,JioHotstar,2,English,negative,0.9957,content_library;ads
+R133,cf08903b-b57d-46b6-a069-606235a7ec80,JioHotstar,3,English,negative,0.9922,account_management;stability_playback
+R134,981b4204-f3d2-4eca-9a52-06ffca8c959c,JioHotstar,3,English,negative,0.9894,content_library;device_compatibility
+R135,3e072837-ada3-4d4d-bbe0-b1d3c2689b6a,Netflix,4,English,negative,0.9049,content_library
+R136,6b5ad093-e361-40a3-98e9-5143366580ed,Netflix,5,English,positive,0.9949,
+R137,ec0330da-1c8d-4bbb-bb1f-28ba06028697,Amazon Prime Video,1,English,negative,0.9956,
+R138,c99d7f93-7145-4559-ad42-e99bcd7463b5,JioHotstar,5,English,neutral,0.9772,
+R139,bd14c0e6-8cc4-4c9b-b4ff-f7abc3fa5870,Netflix,5,English,positive,0.9956,
+R140,db6bada2-f415-406e-84b1-0d29f1649a37,Amazon Prime Video,4,Hinglish,negative,0.9043,
+R141,637e48b3-ff89-4493-ba02-cfda0d10bf3d,Amazon Prime Video,1,English,negative,0.9965,ads
+R142,e17bfa9e-ab33-4015-abf9-0e464cdae3ac,Netflix,3,English,negative,0.9177,content_library
+R143,2ea9ada4-1202-45f3-8148-40876bebcd2f,JioHotstar,5,English,positive,0.9850,
+R144,296b7b54-c82c-47bc-afe3-8a7a0c533181,Netflix,5,English,positive,0.7167,content_library
+R145,c362f2af-47e5-442f-bb9d-8b0e9a0daa7b,JioHotstar,1,English,negative,0.9302,
+R146,be8c997f-982d-4b8e-b62d-24336d9443e7,Amazon Prime Video,5,English,positive,0.9942,
+R147,a499e4cd-3db6-411d-9d8b-0f8c105a8c4d,JioHotstar,1,Hindi,negative,0.9951,
+R148,94698198-3570-49be-bfdb-d36b48f38f23,Netflix,5,English,positive,0.9949,
+R149,a6f20cbe-09d0-486c-99c0-c0f180b223e9,Amazon Prime Video,1,English,negative,0.9958,content_library
+R150,1bec859b-11a4-426a-8b54-edfd8da27357,Netflix,5,English,positive,0.9949,

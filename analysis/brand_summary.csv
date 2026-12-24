@@ -1,0 +1,4 @@
+﻿app,reviews,average_stars,text_labelled_reviews,text_positive,text_neutral,text_negative,text_positive_pct,text_negative_pct,theme_matched,theme_no_match,empty_text
+Netflix,7188,4.18,5201,3600,481,1120,69.22,21.53,1999,5189,0
+JioHotstar,2997,2.57,2192,649,417,1126,29.61,51.37,1355,1642,0
+Amazon Prime Video,2480,2.99,1972,799,162,1011,40.52,51.27,1184,1296,0

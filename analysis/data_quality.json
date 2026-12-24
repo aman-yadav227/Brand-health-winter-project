@@ -1,0 +1,27 @@
+{
+  "checks": "passed",
+  "review_count": 12665,
+  "date_start": "2026-11-01",
+  "date_end": "2026-11-30",
+  "reviews_by_app": {
+    "Netflix": 7188,
+    "JioHotstar": 2997,
+    "Amazon Prime Video": 2480
+  },
+  "text_labelled": 9365,
+  "theme_matched": 4538,
+  "checked": [
+    "unique app and review IDs",
+    "unchanged fields across pipeline stages",
+    "ratings and rating labels",
+    "text labels and scores",
+    "current theme rules",
+    "summary counts",
+    "dashboard daily totals"
+  ],
+  "limitations": [
+    "Automated labels are heuristic and require independent human review.",
+    "Review IDs do not establish whether reviews are authentic.",
+    "Dashboard visual interactions were not browser verified in this environment."
+  ]
+}

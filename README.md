@@ -1,75 +1,39 @@
 # OTT Brand Health
 
-A review-based comparison of Netflix, JioHotstar, and Amazon Prime Video. This project uses public Google Play reviews to explore what people say about each app and its service.
+A review-based comparison of Netflix, the focal brand, with JioHotstar and Amazon Prime Video. The project turns Google Play reviews into sentiment and topic summaries and an interactive dashboard.
 
-## Project question
+## Scope
 
-How do Google Play reviewers in India compare Netflix, JioHotstar, and Amazon Prime Video on content and app experience?
+- Google Play India storefront, November 1–30, 2026
+- 12,665 reviews across the three apps
+- Netflix 7,188 · JioHotstar 2,997 · Amazon Prime Video 2,480
+- The attempted Apple public feed returned no reviews for this period. The dataset contains Google Play reviews only.
 
-## Current scope
+Storefront country does not establish the reviewer's residence. Reviews reflect people who posted and cannot measure awareness or market share.
 
-- **Apps:** Netflix, JioHotstar, Amazon Prime Video
-- **Store:** Google Play only
-- **Country:** India
-- **Review dates:** November 1–30, 2026
-- **Dataset:** 12,665 reviews: Netflix 7,188; JioHotstar 2,997; Amazon Prime Video 2,480
+## Explore the results
 
-Apple's public review feed did not return reviews from this period, so App Store data is not included. Reviews reflect people who chose to post; they do not measure brand awareness among non-users.
+- [Analysis report](analysis/BRAND_HEALTH_REPORT.md) contains comparisons, suggested follow-up and limitations.
+- Open [dashboard/index.html](dashboard/index.html) locally in a browser. It works offline and offers date windows, custom dates, platform and topic filters, bar charts, daily trends, counts and percentages.
+- [Brand summary](analysis/brand_summary.csv) and [theme summary](analysis/theme_summary.csv) contain the figures behind the report.
+- [Data quality checks](analysis/data_quality.json) record pipeline integrity checks.
 
-## Project structure
+The dashboard covers the dates in the dataset. Its negative plus topic measure counts negative overall text labels that co-occur with a topic. Mixed reviews can criticize a different topic, so this measure cannot establish topic-specific complaint counts.
 
-```text
-DATA/
-├── raw/
-│   └── reviews_november_2026.csv
-└── processed/
-    ├── reviews_november_2026_labeled.csv
-    └── reviews_november_2026_processed.csv
-scripts/
-├── collect_reviews.py
-├── label_rating_sentiment.py
-├── label_text_sentiment.py
-└── preview_sentiment_sample.py
-requirements.txt
-README.md
-```
+## Data and code
 
-## What the data files contain
+- DATA/raw contains the collected CSV.
+- DATA/processed contains rating-labelled, text-labelled and themed CSVs.
+- scripts contains collection, labelling, tagging, audit, dashboard and report builders.
+- analysis contains summaries, review samples and audit outputs.
+- dashboard contains the generated offline page and its editable template.
 
-- **Raw CSV:** collected review fields, including app, store, country, date, rating, review text, and app version.
-- **Rating-labelled CSV:** raw fields plus `rating_sentiment`, assigned from stars: 4–5 positive, 3 neutral, 1–2 negative.
-- **Processed CSV:** rating-labelled data plus `text_language`, `text_sentiment`, and `text_sentiment_score`.
+Rating labels use 4–5 stars for positive, 3 for neutral and 1–2 for negative. The text model labelled 9,365 reviews identified as English, Hindi or Hinglish. The remaining 3,300 have no text sentiment label. Language detection and topic tagging use heuristics that can miss context.
 
-The text model labelled 9,365 English, Hindi, and Hinglish reviews (9,039 English, 285 Hinglish, and 41 Hindi). The remaining 3,300 reviews were classified as other or uncertain language and have blank text sentiment. These model predictions are preliminary: review a sample before treating them as confirmed findings.
+For reproducibility details, see [technical notes](analysis/REPRODUCIBILITY.md).
 
-## Run the pipeline
+## Review quality
 
-The sentiment model setup below is for the project's Intel Mac environment with Python 3.12. From the project folder, run:
+The 150 earlier annotations were guided practice. A separate 60-review AI-assisted development review informed the keyword rules. Its [theme metrics](analysis/theme_audit_ai_metrics.csv) and [sentiment comparison](analysis/sentiment_ai_diagnostic.csv) are diagnostic results from the development sample. They do not establish independent human accuracy.
 
-```bash
-python3.12 -m venv .venv-sentiment
-source .venv-sentiment/bin/activate
-python -m pip install -r requirements.txt
-python scripts/label_rating_sentiment.py
-python scripts/label_text_sentiment.py
-```
-
-The text script saves checkpoints in `DATA/processed/reviews_november_2026_processed.csv` as it works, and can reuse completed labels after an interruption. The model files are cached under `.cache/` and are not part of GitHub.
-
-To preview a small sample of model predictions, run `python scripts/preview_sentiment_sample.py`. To collect the November review data again, run `python scripts/collect_reviews.py`; this refreshes the raw CSV from the available store feeds.
-
-## Themes to examine
-
-- Content library, variety, and discovery
-- Entertainment and viewing experience
-- Subscription and value for money
-- Ease of use and navigation
-- Device compatibility and account management
-- App stability, loading, and playback
-
-## Next analysis steps
-
-1. Manually review a sample of text sentiment labels, especially Hindi and Hinglish.
-2. Group review text into the themes above.
-3. Compare themes and sentiment across the three apps.
-4. Present the findings with charts and clear limitations.
+For a future independent check, [human_holdout_sample.csv](analysis/human_holdout_sample.csv) contains 60 reviews excluded from the earlier samples. Have a reviewer fill the manual columns before opening the key. See [the audit guide](analysis/THEME_TAGGING.md) for commands and limitations.

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OTT Brand Health | Review dashboard</title>
+<style>
+:root{color-scheme:light;--bg:#f3f5f8;--paper:#fff;--ink:#182638;--muted:#526477;--line:#dce3eb;--accent:#244c82;--netflix:#bc3545;--jio:#7054ba;--prime:#087b82}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select,input{font:inherit}button,select,input{border:1px solid #c5d0dc;border-radius:8px;background:var(--paper);color:var(--ink)}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #77a6df;outline-offset:2px}main{max-width:1250px;margin:auto;padding:28px 26px 48px}.masthead{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:22px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,4vw,46px);letter-spacing:-.045em;line-height:1.12;margin:5px 0 7px}h2{font-size:20px;letter-spacing:-.025em}h3{font-size:15px}.sub,.hint{color:var(--muted)}.sub{font-size:15px}.badge{background:#e5edf8;color:#244c82;padding:6px 12px;border-radius:30px;font-size:12px;font-weight:650;white-space:nowrap}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 2px 6px #233a5010}.filters{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px;align-items:start}.field-label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:7px}.presets,.segments,.dates,.apps{display:flex;gap:7px;flex-wrap:wrap}.presets button,.segments button{padding:7px 11px;font-size:13px;font-weight:600}.presets button[aria-pressed=true],.segments button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}.dates{margin-top:9px;align-items:center}.dates input{padding:6px;min-width:0;width:135px;font-size:13px}.apps label{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:13px}.apps input{accent-color:var(--accent);margin:0}.field select{width:100%;padding:9px}.reset{padding:7px 12px;font-size:13px}.filter-head,.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.filter-head{margin-bottom:15px}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.kpi{padding:16px 19px}.kpi-label{font-weight:650;font-size:13px;color:var(--muted)}.kpi-value{font-size:32px;line-height:1.2;font-weight:740;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin:4px 0}.hint{font-size:12px}.chart-panel{margin-bottom:18px}.panel-head{margin-bottom:12px}.chart-controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap}.chart-controls select{padding:7px 10px;font-size:13px}.chart-controls .field-label{margin-bottom:3px}.bars{display:grid;gap:19px;padding:20px 0 10px}.bar-row{display:grid;grid-template-columns:145px minmax(50px,1fr) 76px;gap:12px;align-items:center}.bar-name{font-weight:650;font-size:14px;display:flex;align-items:center;gap:8px}.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}.track{height:22px;background:#edf1f5;border-radius:5px;overflow:hidden}.fill{height:100%;border-radius:5px;min-width:0}.bar-value{text-align:right;font-variant-numeric:tabular-nums;font-weight:650}.legend{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0;font-size:12px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:6px}.trend svg{width:100%;display:block;min-height:180px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}th,td{padding:11px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:12px;color:var(--muted);font-weight:700}tbody tr:last-child td{border-bottom:0}.topic-btn{border:0;background:transparent;padding:3px 0;text-align:left;font-weight:600;color:var(--accent)}tr.selected td{background:#eef4fc}.footnote{margin-top:14px;color:var(--muted);font-size:13px;max-width:900px}.empty{padding:26px;color:var(--muted);text-align:center}.period{font-size:13px;color:var(--muted);margin-top:10px}.matrix-title{margin-bottom:5px}
+@media(max-width:850px){.filters{grid-template-columns:1fr 1fr}.filters .field:last-child{grid-column:1/-1}.bar-row{grid-template-columns:130px minmax(40px,1fr) 65px}}
+@media(max-width:580px){main{padding:17px 12px 30px}.masthead{display:block}.badge{display:inline-block;margin-top:10px}.panel{padding:14px;border-radius:12px}.filters,.kpis{grid-template-columns:1fr}.filters .field:last-child{grid-column:auto}.kpis{gap:8px}.kpi{padding:12px 15px}.kpi-value{font-size:26px}.bar-row{grid-template-columns:1fr 60px;gap:4px}.bar-name{grid-column:1/-1}.track{height:17px}.chart-controls{gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<header class="masthead"><div><div class="eyebrow">OTT research / India</div><h1>Brand Health Dashboard</h1><p class="sub">Explore review signals for Netflix and its competitors.</p></div><span class="badge">Google Play · November 2026</span></header>
+<section class="panel" aria-label="Dashboard filters">
+ <div class="filter-head"><h2>Explore reviews</h2><button class="reset" id="reset" type="button">Reset filters</button></div>
+ <div class="filters">
+  <div class="field"><span class="field-label">Date range</span><div class="presets" id="presets"><button type="button" data-days="10">10 days</button><button type="button" data-days="15">15 days</button><button type="button" data-days="20">20 days</button><button type="button" data-days="30">30 days</button></div>
+   <div class="dates"><label><span class="field-label">From</span><input type="date" id="start"></label><label><span class="field-label">To</span><input type="date" id="end"></label></div></div>
+  <div class="field"><span class="field-label">Platforms</span><div class="apps" id="apps"></div></div>
+  <div class="field"><label class="field-label" for="theme">Review topic</label><select id="theme"></select><p class="hint" style="margin-top:7px">Topics can overlap within a review.</p></div>
+ </div><p class="period" id="period" aria-live="polite"></p>
+</section>
+<section class="kpis" aria-label="Selected period summary" aria-live="polite">
+ <div class="panel kpi"><div class="kpi-label">Reviews in selection</div><div class="kpi-value" id="total">–</div><div class="hint">Across selected platforms</div></div>
+ <div class="panel kpi"><div class="kpi-label">Text sentiment coverage</div><div class="kpi-value" id="coverage">–</div><div class="hint" id="coverageDetail"></div></div>
+ <div class="panel kpi"><div class="kpi-label" id="negativeLabel">Negative reviews mentioning ads</div><div class="kpi-value" id="negativeTotal">–</div><div class="hint">Overall text sentiment is negative</div></div>
+</section>
+<section class="panel chart-panel">
+ <div class="panel-head"><div><h2 id="chartTitle">Platform comparison</h2><p class="hint" id="chartSubtitle"></p></div>
+  <div class="chart-controls"><div><span class="field-label">Chart type</span><div class="segments" id="chartTypes"><button type="button" data-type="bars" aria-pressed="true">Bars</button><button type="button" data-type="line" aria-pressed="false">Daily trend</button></div></div>
+  <div><label class="field-label" for="metric">Measure</label><select id="metric"><option value="negative">Negative + topic</option><option value="mentions">All topic mentions</option></select></div>
+  <div><label class="field-label" for="unit">Display</label><select id="unit"><option value="count">Review count</option><option value="percent">% of reviews</option></select></div></div>
+ </div>
+ <div id="chart" aria-live="polite"></div>
+</section>
+<section class="panel">
+ <div class="panel-head"><div><h2 class="matrix-title">All topics by platform</h2><p class="hint">Select a topic to update the chart above.</p></div></div>
+ <div class="table-wrap"><table><thead id="matrixHead"></thead><tbody id="matrixBody"></tbody></table></div>
+</section>
+<p class="footnote">Source · India Google Play reviews, November 1–30, 2026. Topics use keyword rules and require an independent audit. “Negative + topic” counts reviews with negative overall text sentiment that also mention the topic. A mixed review may criticize a different topic. Percentages use all reviews for each platform in the selected period. Reviews without text sentiment cannot contribute to negative counts.</p>
+</main>
+<script>
+const DATA = __DASHBOARD_DATA__;
+const APPS = [
+ {name:'Netflix',color:'#bc3545'}, {name:'JioHotstar',color:'#7054ba'}, {name:'Amazon Prime Video',color:'#087b82'}
+];
+const THEMES = [
+ ['ads','Ads'],['subscription_value','Subscription & value'],['content_library','Content library'],['entertainment','Entertainment'],
+ ['usability_discovery','Usability & discovery'],['device_compatibility','Device compatibility'],['account_management','Account management'],['stability_playback','Stability & playback']
+];
+const $ = id => document.getElementById(id);
+const fmt = n => new Intl.NumberFormat('en-US',{maximumFractionDigits:1}).format(n);
+const pct = (n,d) => d ? 100*n/d : 0;
+const iso = date => date.toISOString().slice(0,10);
+const dateOf = s => new Date(s+'T00:00:00Z');
+const shift = (s,days) => {const d=dateOf(s);d.setUTCDate(d.getUTCDate()+days);return iso(d)};
+const shortDate = s => dateOf(s).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const topicName = key => THEMES.find(t=>t[0]===key)[1];
+const minDate = DATA[0].date, maxDate = DATA[DATA.length-1].date;
+let selected = new Set(APPS.map(a=>a.name)), chartType='bars', activeDays=30;
+$('start').min=$('end').min=minDate;$('start').max=$('end').max=maxDate;
+$('theme').innerHTML=THEMES.map(([key,label])=>`<option value="${key}">${label}</option>`).join('');
+$('apps').innerHTML=APPS.map((a,i)=>`<label><input type="checkbox" data-app="${i}" checked><span class="dot" style="background:${a.color}"></span>${a.name}</label>`).join('');
+function reset(){selected=new Set(APPS.map(a=>a.name));document.querySelectorAll('[data-app]').forEach(e=>e.checked=true);$('theme').value='ads';$('metric').value='negative';$('unit').value='count';chartType='bars';setRange(30,maxDate);}
+function setRange(days,endDate=$('end').value||maxDate){const end=endDate<minDate?minDate:endDate>maxDate?maxDate:endDate;$('end').value=end;const start=shift(end,-days+1);$('start').value=start<minDate?minDate:start;activeDays=Math.round((dateOf(end)-dateOf($('start').value))/86400000)+1;render();}
+function selectedApps(){return APPS.filter(a=>selected.has(a.name))}
+function aggregate(start,end){
+ const result=Object.fromEntries(APPS.map(a=>[a.name,{total:0,labeled:0,negative:0,topics:{}}]));
+ for(const row of DATA){if(row.date<start||row.date>end||!selected.has(row.app))continue;
+  const v=result[row.app];v.total+=row.total;v.labeled+=row.labeled;v.negative+=row.negative;
+  for(const [key,values] of Object.entries(row.topics)){const t=v.topics[key]??(v.topics[key]=[0,0]);t[0]+=values[0];t[1]+=values[1];}
+ }return result;
+}
+function measure(v,key){return (v.topics[key]||[0,0])[$('metric').value==='negative'?1:0]}
+function display(n,total){return $('unit').value==='percent'?`${pct(n,total).toFixed(1)}%`:fmt(n)}
+function renderBars(agg,apps,key){
+ const values=apps.map(a=>{const v=agg[a.name];return {a,n:measure(v,key),value:$('unit').value==='percent'?pct(measure(v,key),v.total):measure(v,key),total:v.total}});
+ const max=Math.max(1,...values.map(v=>v.value));
+ return `<div class="bars" role="img" aria-label="Platform comparison for ${topicName(key)}">${values.map(({a,n,value,total})=>`<div class="bar-row"><div class="bar-name"><span class="dot" style="background:${a.color}"></span>${a.name}</div><div class="track"><div class="fill" style="width:${100*value/max}%;background:${a.color}"></div></div><div class="bar-value">${display(n,total)}</div></div>`).join('')}</div>`;
+}
+function renderTrend(apps,key,start,end){
+ const days=[];for(let d=start;d<=end;d=shift(d,1))days.push(d);
+ const daily=new Map(DATA.filter(r=>r.date>=start&&r.date<=end).map(r=>[r.date+'|'+r.app,r]));
+ const series=apps.map(a=>({a,points:days.map(d=>{const r=daily.get(d+'|'+a.name);if(!r||!r.total)return null;const n=(r.topics[key]||[0,0])[$('metric').value==='negative'?1:0];return $('unit').value==='percent'?pct(n,r.total):n;})}));
+ const peak=Math.max(1,...series.flatMap(s=>s.points.filter(v=>v!==null)));const top=peak<=4?4:Math.ceil(peak/4)*4;
+ const W=820,H=295,L=54,R=18,T=16,B=45,plotW=W-L-R,plotH=H-T-B;
+ const x=i=>L+(days.length===1?plotW/2:plotW*i/(days.length-1));const y=v=>T+plotH*(1-v/top);
+ let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily trend for ${topicName(key)}">`;
+ for(let i=0;i<=4;i++){const val=top*i/4,yy=y(val);svg+=`<line x1="${L}" y1="${yy}" x2="${W-R}" y2="${yy}" stroke="#dce3eb"/><text x="${L-9}" y="${yy+4}" text-anchor="end" fill="#526477" font-size="12">${fmt(val)}${$('unit').value==='percent'?'%':''}</text>`;}
+ const ticks=new Set(Array.from({length:Math.min(6,days.length)},(_,i)=>Math.round(i*(days.length-1)/Math.max(1,Math.min(6,days.length)-1))));
+ for(const i of ticks)svg+=`<text x="${x(i)}" y="${H-15}" text-anchor="middle" fill="#526477" font-size="12">${shortDate(days[i])}</text>`;
+ for(const s of series){let path='',open=false;for(let i=0;i<s.points.length;i++){const v=s.points[i];if(v===null){open=false;continue;}path+=`${open?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)} `;open=true;}
+  svg+=`<path d="${path}" fill="none" stroke="${s.a.color}" stroke-width="2.7" stroke-linejoin="round"/>`;
+  s.points.forEach((v,i)=>{if(v!==null)svg+=`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="${s.a.color}"><title>${s.a.name}, ${shortDate(days[i])}: ${fmt(v)}${$('unit').value==='percent'?'%':''}</title></circle>`;});
+ }svg+='</svg>';
+ return `<div class="trend">${svg}</div><div class="legend">${apps.map(a=>`<span><i class="dot" style="background:${a.color}"></i>${a.name}</span>`).join('')}</div>`;
+}
+function render(){
+ const start=$('start').value,end=$('end').value,key=$('theme').value,apps=selectedApps();if(!start||!end||start>end)return;
+ const agg=aggregate(start,end);let total=0,labeled=0,neg=0;
+ for(const a of apps){const v=agg[a.name];total+=v.total;labeled+=v.labeled;neg+=(v.topics[key]||[0,0])[1];}
+ $('total').textContent=fmt(total);$('coverage').textContent=`${pct(labeled,total).toFixed(1)}%`;$('coverageDetail').textContent=`${fmt(labeled)} of ${fmt(total)} reviews`;
+ $('negativeLabel').textContent=`Negative reviews mentioning ${topicName(key).toLowerCase()}`;$('negativeTotal').textContent=fmt(neg);
+ $('period').textContent=`${shortDate(start)} – ${shortDate(end)}, ${end.slice(0,4)} · ${Math.round((dateOf(end)-dateOf(start))/86400000)+1} calendar days`;
+ document.querySelectorAll('[data-days]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.days)===activeDays)));
+ document.querySelectorAll('[data-type]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.type===chartType)));
+ $('chartTitle').textContent=chartType==='bars'?'Platform comparison':'Daily trend';
+ $('chartSubtitle').textContent=`${topicName(key)} · ${$('metric').value==='negative'?'Negative overall text + topic mention':'All topic mentions'} · ${$('unit').value==='percent'?'Share of all platform reviews':'Number of reviews'}`;
+ $('chart').innerHTML=!apps.length?'<div class="empty">Select at least one platform.</div>':chartType==='bars'?renderBars(agg,apps,key):renderTrend(apps,key,start,end);
+ $('matrixHead').innerHTML=`<tr><th scope="col">Topic</th>${apps.map(a=>`<th scope="col">${a.name}</th>`).join('')}</tr>`;
+ $('matrixBody').innerHTML=THEMES.map(([k,label])=>`<tr class="${k===key?'selected':''}"><td><button type="button" class="topic-btn" data-topic="${k}" aria-pressed="${k===key}">${label}</button></td>${apps.map(a=>`<td>${display(measure(agg[a.name],k),agg[a.name].total)}</td>`).join('')}</tr>`).join('');
+ document.querySelectorAll('[data-topic]').forEach(b=>b.onclick=()=>{$('theme').value=b.dataset.topic;render()});
+}
+$('presets').onclick=e=>{const b=e.target.closest('[data-days]');if(b)setRange(Number(b.dataset.days))};
+$('apps').onchange=e=>{if(!e.target.matches('[data-app]'))return;const name=APPS[Number(e.target.dataset.app)].name;if(e.target.checked)selected.add(name);else selected.delete(name);render()};
+$('chartTypes').onclick=e=>{const b=e.target.closest('[data-type]');if(b){chartType=b.dataset.type;render()}};
+for(const id of ['theme','metric','unit'])$(id).onchange=render;
+$('start').onchange=()=>{if(!$('start').value)return;if($('start').value<$('start').min)$('start').value=minDate;if($('start').value>maxDate)$('start').value=maxDate;if($('start').value>$('end').value)$('end').value=$('start').value;activeDays=0;render()};
+$('end').onchange=()=>{if(!$('end').value)return;if($('end').value<minDate)$('end').value=minDate;if($('end').value>maxDate)$('end').value=maxDate;if($('end').value<$('start').value)$('start').value=$('end').value;activeDays=0;render()};
+$('reset').onclick=reset;reset();
+</script>
+</body>
+</html>
